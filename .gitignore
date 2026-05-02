@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Temporäre Run-Daten der App
+tmp/
+
+# OS / Editor
+.DS_Store
+.Rhistory
+.idea/
+.vscode/
+*.swp
